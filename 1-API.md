@@ -5,7 +5,8 @@
 - [<code>POST</code> /auth/login](https://github.com/miramo/senscritique-api/wiki/2.1-Login)
 
 ##### Users
-- [<code>GET</code> /users/me](https://github.com/miramo/senscritique-api/wiki/2.2-User-infos)
+- [<code>GET</code> /users/me](https://github.com/miramo/senscritique-api/wiki/2.2-User-infos#get-usersme)
+- [<code>GET</code> /users/:id](https://github.com/miramo/senscritique-api/wiki/2.2-User-infos#get-usersid)
 
 ##### Search
 - [<code>GET</code> /search/type?query=](https://github.com/miramo/senscritique-api/wiki/2.3-Search)
