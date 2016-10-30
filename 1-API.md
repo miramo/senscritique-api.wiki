@@ -16,4 +16,4 @@
 
 ##### Movies
 - [<code>GET</code> /movies/:id](https://github.com/miramo/senscritique-api/wiki/2.5-Movies#get-moviesid)
-- [<code>GET</code> /movies/popular](https://github.com/miramo/senscritique-api/wiki/2.5-Movies#get-movies-popular)
+- [<code>GET</code> /movies/popular](https://github.com/miramo/senscritique-api/wiki/2.5-Movies#get-moviespopular)
