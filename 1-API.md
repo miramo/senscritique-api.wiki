@@ -23,7 +23,7 @@
 ##### Movies
 - [<code>GET</code> /movies/:id](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesid)
 - [<code>GET</code> /movies/popular](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviespopular)
-- ~~[<code>GET</code> /movies/out_week](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesnowplaying)~~  
+- ~~[<code>GET</code> /movies/out_week](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesoutweek)~~  
 - ~~[<code>GET</code> /movies/in_theaters](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesintheaters)~~  
 
 ##### ~~Shows~~
