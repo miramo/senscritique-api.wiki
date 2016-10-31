@@ -48,6 +48,6 @@
 - [<code>GET</code> /comics/popular/mangas](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularmangas)
 
 ##### Musics
-- [<code>GET</code> /musics/:id](https://github.com/miramo/senscritique-api/wiki/1.9-Musics#get-musicsid)
-- [<code>GET</code> /musics/popular](https://github.com/miramo/senscritique-api/wiki/1.9-Musics#get-musicspopular)
-- [<code>GET</code> /musics/soon](https://github.com/miramo/senscritique-api/wiki/1.9-Musics#get-musicssoon)
+- [<code>GET</code> /musics/:id](https://github.com/miramo/senscritique-api/wiki/1.10-Musics#get-musicsid)
+- [<code>GET</code> /musics/popular](https://github.com/miramo/senscritique-api/wiki/1.10-Musics#get-musicspopular)
+- [<code>GET</code> /musics/soon](https://github.com/miramo/senscritique-api/wiki/1.10-Musics#get-musicssoon)
