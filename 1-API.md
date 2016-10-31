@@ -9,8 +9,13 @@
 - [<code>GET</code> /users/:id](https://github.com/miramo/senscritique-api/wiki/1.2-User-infos#get-usersid)
 
 ##### Search
-- [<code>GET</code> /search/?query=](https://github.com/miramo/senscritique-api/wiki/1.3.1-Global-search)
-- [<code>GET</code> /search/type?query=](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
+- [<code>GET</code> /search](https://github.com/miramo/senscritique-api/wiki/1.3.1-Global-search)
+- [<code>GET</code> /search/movie](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
+- [<code>GET</code> /search/show](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
+- [<code>GET</code> /search/game](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
+- [<code>GET</code> /search/book](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
+- [<code>GET</code> /search/comic](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
+- [<code>GET</code> /search/music](https://github.com/miramo/senscritique-api/wiki/1.3.2-Search-by-type)
 
 ##### Rate
 - [<code>POST</code> rate/:id](https://github.com/miramo/senscritique-api/wiki/1.4-Rate)
