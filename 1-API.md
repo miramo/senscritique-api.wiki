@@ -44,6 +44,7 @@
 
 ##### ~~Comics~~
 - ~~[<code>GET</code> /comics/:id](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicsid)~~  
+- ~~[<code>GET</code> /comics/popular](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopular)~~  
 - ~~[<code>GET</code> /comics/popular/franco_belge](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularfrancobelge)~~  
 - ~~[<code>GET</code> /comics/popular/comics](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularcomics)~~  
 - ~~[<code>GET</code> /comics/popular/mangas](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularmangas)~~  
