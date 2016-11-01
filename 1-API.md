@@ -23,13 +23,13 @@
 ##### Movies
 - [<code>GET</code> /movies/:id](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesid)
 - [<code>GET</code> /movies/popular](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviespopular)
-- [<code>GET</code> /movies/out_week](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesoutweek)
-- [<code>GET</code> /movies/in_theaters](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesintheaters)
+- [<code>GET</code> /movies/out_week](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesout_week)
+- [<code>GET</code> /movies/in_theaters](https://github.com/miramo/senscritique-api/wiki/1.5-Movies#get-moviesin_theaters)
 
 ##### ~~Shows~~
 - ~~[<code>GET</code> /shows/:id](https://github.com/miramo/senscritique-api/wiki/1.6-Shows#get-showsid)~~  
 - ~~[<code>GET</code> /shows/popular](https://github.com/miramo/senscritique-api/wiki/1.6-Shows#get-showspopular)~~  
-- ~~[<code>GET</code> /shows/on_tv](https://github.com/miramo/senscritique-api/wiki/1.6-Shows#get-showsontv)~~  
+- ~~[<code>GET</code> /shows/on_tv](https://github.com/miramo/senscritique-api/wiki/1.6-Shows#get-showson_tv)~~  
 
 ##### ~~Games~~
 - ~~[<code>GET</code> /games/:id](https://github.com/miramo/senscritique-api/wiki/1.7-Games#get-gamesid)~~  
@@ -40,12 +40,12 @@
 ##### ~~Books~~
 - ~~[<code>GET</code> /books/:id](https://github.com/miramo/senscritique-api/wiki/1.8-Books#get-booksid)~~  
 - ~~[<code>GET</code> /books/popular](https://github.com/miramo/senscritique-api/wiki/1.8-Books#get-bookspopular)~~  
-- ~~[<code>GET</code> /books/best_sales](https://github.com/miramo/senscritique-api/wiki/1.8-Books#get-booksbestsales)~~  
+- ~~[<code>GET</code> /books/best_sales](https://github.com/miramo/senscritique-api/wiki/1.8-Books#get-booksbest_sales)~~  
 
 ##### ~~Comics~~
 - ~~[<code>GET</code> /comics/:id](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicsid)~~  
 - ~~[<code>GET</code> /comics/popular](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopular)~~  
-- ~~[<code>GET</code> /comics/popular/franco_belge](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularfrancobelge)~~  
+- ~~[<code>GET</code> /comics/popular/franco_belge](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularfranco_belge)~~  
 - ~~[<code>GET</code> /comics/popular/comics](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularcomics)~~  
 - ~~[<code>GET</code> /comics/popular/mangas](https://github.com/miramo/senscritique-api/wiki/1.9-Comics#get-comicspopularmangas)~~  
 
